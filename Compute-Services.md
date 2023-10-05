@@ -1,6 +1,5 @@
-# Compute Services
 
-## EC2 (Amazon Elasctic Compute Cloud)
+## EC2 (Amazon Elastic Compute Cloud)
 
 #### What is it?
 
