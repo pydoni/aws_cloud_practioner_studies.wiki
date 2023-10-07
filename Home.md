@@ -10,7 +10,7 @@ If you identify any incoherences feel free to send a PR.
 ## Table of Contents
 
 * [Cloud introduction](#)
-* [Pricing](#)
+* [AWS global infrastructure](#)
 * [Shared Responsability model](#)
 * [Well Architected Framework](#)
 * [Services](#)
