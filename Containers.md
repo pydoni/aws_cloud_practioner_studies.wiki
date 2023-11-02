@@ -1,6 +1,5 @@
-# Containers
 
-### Elastic Containers Service(ECS)
+## Elastic Containers Service(ECS)
 
 ### What is Amazon ECS
 Amazon ECS is a service that allows you to run, stop, and manage Docker containers on a cluster of Amazon Elastic Compute Cloud (Amazon EC2) instances or AWS Fargate, a serverless compute engine for containers. It abstracts the underlying infrastructure, making it easier to deploy and manage containerized applications.
@@ -50,7 +49,7 @@ Amazon ECS pricing is based on the resources you consume, such as the number of 
 
 ***
 
-### Elastic Kubernetes Service(EKS)
+## Elastic Kubernetes Service(EKS)
 
 ### What is Amazon Elastic Kubernetes Service (Amazon EKS)?
 Amazon EKS is a fully managed service that allows you to easily deploy, manage, and scale containerized applications using Kubernetes. It abstracts the underlying infrastructure and takes care of tasks like cluster provisioning, patching, scaling, and load balancing, so you can focus on your application and not worry about the Kubernetes control plane.
