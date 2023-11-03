@@ -1,6 +1,7 @@
+##  What is AWS
 Amazon Web Services (AWS) is a cloud computing platform provided by Amazon. AWS's global infrastructure is an extensive and highly distributed network of data centers and services that span the globe. This infrastructure is designed to provide high availability, low-latency, and scalable cloud computing services to customers worldwide.
 
-Here's an overview of AWS's global infrastructure:
+## AWS's global infrastructure Key Features
 
 * **Regions**: AWS divides the world into geographical regions, each of which is a separate geographic area with multiple data centers. As of my last knowledge update in January 2022, AWS had 25 geographic regions worldwide. Each region is completely isolated from the others, both physically and logically, to ensure data sovereignty and compliance with local regulations.
 
