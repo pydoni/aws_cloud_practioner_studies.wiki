@@ -111,7 +111,7 @@ Amazon DynamoDB pricing is a comprehensive model that considers various factors.
 
 ***
 
-### Amazon Aurora
+## Amazon Aurora
 
 ### What the Service Is:
 Amazon Aurora is a cloud-based relational database service. It's compatible with MySQL and PostgreSQL, which means you can use existing MySQL or PostgreSQL drivers and tools to work with Aurora. However, it provides significant performance and availability enhancements over traditional MySQL and PostgreSQL databases.
