@@ -10,7 +10,7 @@ If you identify any incoherences feel free to send a PR.
 ## Table of Contents
 
 * [Cloud Computing introduction](#)
-* [AWS Global Infrastructure](https://github.com/pydoni/aws_cloud_practioner_studies/wiki/AWS-Global-Infraestructure)
+* [AWS Global Infrastructure](AWS Global Infrastructure)
 * [AWS Shared Responsability model](#)
 * [AWS Well Architected Framework](#)
 * [Services](#)
